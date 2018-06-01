@@ -1,8 +1,10 @@
 The following building types are defined:
 
+see [Here](https://www.wbdg.org/FFC/DHS/ARCHIVES/fema310.pdf)
+
 | No. | Label | description | height range,  in no. of stories (expected) | 
 | --- | ----- | ----------- | ------ |
-| 1 | W1 | Wood, Light Frame, Area <= 500 m2 |  All (1)|
+| 1 | [W1](W1-WOOD) | Wood, Light Frame, Area <= 500 m2 |  All (1)|
 | 2 | W2 | Wood, Area > 500 m2 | All (2) |
 | 3 | S1L | Steel Moment Frame, low-rise |  1-3 (2)  |
 | 4 | S1M | Steel Moment Frame, medium-rise |  4-7 (5)  |
