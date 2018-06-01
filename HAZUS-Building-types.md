@@ -2,7 +2,7 @@ The following building types are defined:
 
 see [Here](https://www.wbdg.org/FFC/DHS/ARCHIVES/fema310.pdf)
 
-| No. | Label | description | height range,  in no. of stories (expected) | 
+| No. | Label | Description | Height range,  in no. of stories (expected) | 
 | --- | ----- | ----------- | ------ |
 | 1 | W1 | [Wood, Light Frame, Area <= 500 m2](W1) |  All (1)|
 | 2 | W2 | [Wood, Area > 500 m2](W2) | All (2) |
