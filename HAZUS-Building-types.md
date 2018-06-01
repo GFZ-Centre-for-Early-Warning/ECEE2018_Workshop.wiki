@@ -37,8 +37,8 @@ see [Here](https://www.wbdg.org/FFC/DHS/ARCHIVES/fema310.pdf)
 | 31 | RM2L | [Reinforced Masonry Bearing Walls with Precast Concrete Diaphragms](RM2), low-rise | 1-3 (2) |
 | 32 | R2M |  [Reinforced Masonry Bearing Walls with Precast Concrete Diaphragms](RM2), medium-rise |  4-7 (5) |
 | 33 | RM2H | [Reinforced Masonry Bearing Walls with Precast Concrete Diaphragms](RM2), high-rise | 8+ (12) |
-| 34 | URML | [Unreinforced Masonry Bearing Walls](URML), low-rise | 1-3 (2) |
-| 35 | URMM / URM / M |  [Unreinforced Masonry Bearing Walls](URMM), medium-rise |  3+ (3) |
+| 34 | URML | [Unreinforced Masonry Bearing Walls](URM), low-rise | 1-3 (2) |
+| 35 | URMM / URM / M |  [Unreinforced Masonry Bearing Walls](URM), medium-rise |  3+ (3) |
 
 
 
