@@ -1,0 +1,1 @@
+These buildings are similar to RM1 buildings, except the diaphragms consist of metal deck with concrete fill, precast concrete planks, tees, or double-tees, with or without a cast-in-place concrete toppingslab,andarestiffrelativetothewalls. Thefloorandroofframingissupportedoninteriorsteel or concrete frames or interior reinforced masonry walls.
