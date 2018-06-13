@@ -63,7 +63,7 @@ Sometimes this composite structural material or steel reinforced concrete (SRC) 
 ### W - Wood	
 Wood construction may consist of posts or columns and beams as in Post and Beam construction, as light wood framing consisting of closely-spaced posts as in light wood-framed Walls, or as in solid wood construction where thick planks or logs are laid horizontally to create load-bearing Walls.
  
-### ADO - Adobe blocks	NA	قوالب/كتل طين	
+### ADO - Adobe block
 Sun-dried (or air-dried), unfired mud (clay) masonry, where the clay is cast into blocks (and sometimes into bricks) and then laid, as opposed to walls constructed in-place out of earth, as in earth construction (cob or rammed earth). Adobe blocks can be used both in unreinforced and reinforced masonry construction. Several types of reinforcement are available, including wood, bamboo/cane, or fibre reinforcing mesh.
 
 
@@ -88,7 +88,6 @@ It is difficult to identify type of earthen construction when the walls are cove
 Older low-rise masonry buildings in Chile are of adobe construction (see the exposed portion of the wall); adobe is NOT considered to be an earthen construction (it is a masonry construction technology) (S. Brzev)
 Many buildings in Peru are of adobe construction; adobe is NOT considered as earthen construction (it is a masonry construction technology) (S. Brzev)
  
-
 ### ETC - Cob or wet construction
 Stacked earthen construction that uses clay-based soil in the form of a cohesive paste. The material is first kneaded and then shaped into large balls, which are either stacked (piled) on top of one another or thrown forcefully onto the wall. A layer is left to dry before adding the next layer to build up walls. It is not rammed after placement, as with Rammed Earth. It is possible to build very thick walls (thickness varies from 40 to 200 cm) using this technique. The earthen mixture may contain fibres, usually straw, grass, or twigs, but that is not an universal practice. Straw is often used as an additive for cob wall construction in Europe.
 
@@ -106,6 +105,53 @@ It is clear that the structural material of the Lateral Load Resisting System is
  
 ### MEIR - Iron
 Generally cast iron, but includes all grades of iron.
+ 
+### MEO - Metal, other	
+Any metal construction type that is known (and is not steel) but does not fit the descriptions of the other metal construction types in this table.
+
+### MO - Masonry unit, other
+Any masonry type that is known but does not fit the descriptions of the other masonry types in this table.
+ 
+### MR99 - Masonry reinforcement, unknown	
+It is known that the masonry structure is reinforced, but the type of reinforcement is not known.
+ 
+### MUN99 - Masonry unit, unknown	
+It is clear that the structural material is masonry, but the type of masonry is unknown. The build-up of the wall may be hidden, as in the case of a plastered wall, or information about it is unavailable.
+
+### PC - Precast concrete	NA	الجاهزة خرسانه	
+
+Prefabricated (precast) concrete structural elements that are moved into their final position in the structure after they have been cast. They can be tied together by protruding reinforcing bars and in-situ concrete at connections or by on-site welding of cast-in steel connections between elements. Connections to floor slabs are often made by reinforcing bars lapping with reinforcement in floor slab concrete topping. Typical precast elements, such as wall panels, beams and columns are manufactured off site, but they can also be cast on site before being erected, like tilt-up panels.
+
+
+
+
+
+
+
+
+
+ 
+Erection of precast concrete wall panels, New Zealand (A. Charleson)
+
+
+
+Precast concrete wall construction, Denver, USA (K. Porter)
+
+ 
+
+Large panel precast concrete construction is found in Kyrgyzstan and other CIS states (left: K. Kanbolotov; right: U. Begaliev, A. Duishev, and R. Musakov)
+
+ 
+
+ 
+Precast large panel concrete building under construction, Kyrgyzstan (U. Begaliev, A. Duishev, and R. Musakov)
+
+Precast concrete construction technology comprising horizontal wall panels and vertical posts and is used for one-storey housing, Costa Rica (A. Cuevas Ramirez)
+Walls in masonry buildings are usually covered by plaster at the exterior and it is difficult to identify type of masonry unit used in such cases - like in the case of the masonry building in Constitution, Chile shown in the top photo; however, a closer inspection of the walls and the building interior revealed the adobe construction, as shown in the bottom photo (S. Brzev)
+
+This is likely a masonry building, but the type of masonry unit is not known, Halifax, Canada (S. Brzev)
+ 
+
  
 
 
