@@ -53,10 +53,63 @@ These buildings in Vroclaw, Poland are likely of masonry construction, but it is
 ### ME - Metal (except steel)	
 Metal (except steel) is a material like aluminium or iron used as structural elements.
  
+### S - Steel
+Steel is a strong and malleable material (alloy of iron and carbon) used for structural and non-structural purposes. Includes all grades and alloys of steel.
+
+### SRC - Concrete, composite with steel section
+Members of the lateral load-resisting system consist of large metal or steel sections filled with or encased in concrete to increase their strength rather than for fire-protection only.
+Sometimes this composite structural material or steel reinforced concrete (SRC) is used in conjunction with other materials like reinforced concrete or steel construction. For example, a SRC frame might be constructed above or below some reinforced concrete frame stories, or a building might contain both SRC and reinforced concrete or steel frames. In these situations one has to assess whether the SRC frames or members will define the seismic performance of the overall structure. If that is not the case then the other structural material should be selected.
+ 
+### W - Wood	
+Wood construction may consist of posts or columns and beams as in Post and Beam construction, as light wood framing consisting of closely-spaced posts as in light wood-framed Walls, or as in solid wood construction where thick planks or logs are laid horizontally to create load-bearing Walls.
+ 
+### ADO - Adobe blocks	NA	قوالب/كتل طين	
+Sun-dried (or air-dried), unfired mud (clay) masonry, where the clay is cast into blocks (and sometimes into bricks) and then laid, as opposed to walls constructed in-place out of earth, as in earth construction (cob or rammed earth). Adobe blocks can be used both in unreinforced and reinforced masonry construction. Several types of reinforcement are available, including wood, bamboo/cane, or fibre reinforcing mesh.
 
 
 ## Material Technology [ MAT_TECH ]
 A more detailed description of the Material Type
+
+### CLBLH - Fired clay hollow blocks or tiles	NA	مجوفبلاط او قوالب من  الناريالطين الناري	
+Fired clay blocks, lightweight extruded type, with several small perforations. Volume of perforations may range from 25 to 70% of the gross block volume. The perforations are laid in the horizontal direction.
+
+### CLBRH - Fired clay hollow bricks	
+Fired perforated clay bricks with one or more holes (cavities) through the thickness of the brick with the area of cavities in excess of 25% of the volume. The holes can be seen from above after the brick has been laid.
+
+### CLBRS - Fired clay solid bricks
+Fired or burnt solid clay bricks, usually formed in a shape of rectangular prism.
+
+### CT99 - Unknown concrete technology
+It is clear that the structural material is concrete, but the type of concrete construction and whether it was precast, cast-in-place, pre-stressed etc is unknown.
+ 
+### ET99 - Unknown earth technology	
+It is clear that the structural material is earth construction, but the type of construction is unknown. The structural material may be hidden, such as in the case of a plastered earth wall, or information about it is unavailable.
+It is difficult to identify type of earthen construction when the walls are covered with plaster, like in cob construction in India
+Older low-rise masonry buildings in Chile are of adobe construction (see the exposed portion of the wall); adobe is NOT considered to be an earthen construction (it is a masonry construction technology) (S. Brzev)
+Many buildings in Peru are of adobe construction; adobe is NOT considered as earthen construction (it is a masonry construction technology) (S. Brzev)
+ 
+
+### ETC - Cob or wet construction
+Stacked earthen construction that uses clay-based soil in the form of a cohesive paste. The material is first kneaded and then shaped into large balls, which are either stacked (piled) on top of one another or thrown forcefully onto the wall. A layer is left to dry before adding the next layer to build up walls. It is not rammed after placement, as with Rammed Earth. It is possible to build very thick walls (thickness varies from 40 to 200 cm) using this technique. The earthen mixture may contain fibres, usually straw, grass, or twigs, but that is not an universal practice. Straw is often used as an additive for cob wall construction in Europe.
+
+### ETO - Earth technology, other	
+Any earthen construction type that is known but does not fit the descriptions of the other earth construction types in this table.
+ 
+### ETR - Rammed earth	
+Wall construction of earth which is compacted by hand or mechanically into formwork that is then removed and the wall allowed to dry. This technique makes it possible to build monolithic walls in compacted earth.
+Rammed earth walls are constructed using local soil mixed with pebbles and water. The mix is compacted in wooden  formwork (made of planks placed at regular intervals) to form monolithic walls (Aga Khan Development Network)
+
+### MATT99 - Unknown material technology
+
+### ME99 - Metal, unknown
+It is clear that the structural material of the Lateral Load Resisting System is metal (and is not steel), but the type of metal is unknown. The material may be hidden or coated, or information about it is unavailable.
+ 
+### MEIR - Iron
+Generally cast iron, but includes all grades of iron.
+ 
+
+
+
 
 ## Material Properties [ MAT_PROP ]
 Detailed information related to material technology, such as steel connections, types of stone masonry and mortar.
