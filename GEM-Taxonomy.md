@@ -70,10 +70,10 @@ Sun-dried (or air-dried), unfired mud (clay) masonry, where the clay is cast int
 ## Material Technology [ MAT_TECH ]
 A more detailed description of the Material Type
 
-### CLBLH - Fired clay hollow blocks or tiles	NA	مجوفبلاط او قوالب من  الناريالطين الناري	
+### CLBLH - Fired clay hollow blocks or tiles
 Fired clay blocks, lightweight extruded type, with several small perforations. Volume of perforations may range from 25 to 70% of the gross block volume. The perforations are laid in the horizontal direction.
 
-### CLBRH - Fired clay hollow bricks	
+### CLBRH - Fired clay hollow bricks
 Fired perforated clay bricks with one or more holes (cavities) through the thickness of the brick with the area of cavities in excess of 25% of the volume. The holes can be seen from above after the brick has been laid.
 
 ### CLBRS - Fired clay solid bricks
@@ -118,42 +118,9 @@ It is known that the masonry structure is reinforced, but the type of reinforcem
 ### MUN99 - Masonry unit, unknown	
 It is clear that the structural material is masonry, but the type of masonry is unknown. The build-up of the wall may be hidden, as in the case of a plastered wall, or information about it is unavailable.
 
-### PC - Precast concrete	NA	الجاهزة خرسانه	
-
+### PC - Precast concrete	
 Prefabricated (precast) concrete structural elements that are moved into their final position in the structure after they have been cast. They can be tied together by protruding reinforcing bars and in-situ concrete at connections or by on-site welding of cast-in steel connections between elements. Connections to floor slabs are often made by reinforcing bars lapping with reinforcement in floor slab concrete topping. Typical precast elements, such as wall panels, beams and columns are manufactured off site, but they can also be cast on site before being erected, like tilt-up panels.
-
-
-
-
-
-
-
-
-
- 
-Erection of precast concrete wall panels, New Zealand (A. Charleson)
-
-
-
-Precast concrete wall construction, Denver, USA (K. Porter)
-
- 
-
-Large panel precast concrete construction is found in Kyrgyzstan and other CIS states (left: K. Kanbolotov; right: U. Begaliev, A. Duishev, and R. Musakov)
-
- 
-
- 
-Precast large panel concrete building under construction, Kyrgyzstan (U. Begaliev, A. Duishev, and R. Musakov)
-
-Precast concrete construction technology comprising horizontal wall panels and vertical posts and is used for one-storey housing, Costa Rica (A. Cuevas Ramirez)
-Walls in masonry buildings are usually covered by plaster at the exterior and it is difficult to identify type of masonry unit used in such cases - like in the case of the masonry building in Constitution, Chile shown in the top photo; however, a closer inspection of the walls and the building interior revealed the adobe construction, as shown in the bottom photo (S. Brzev)
-
-This is likely a masonry building, but the type of masonry unit is not known, Halifax, Canada (S. Brzev)
- 
-
- 
-
+Walls in masonry buildings are usually covered by plaster at the exterior and it is difficult to identify type of masonry 
 
 
 
